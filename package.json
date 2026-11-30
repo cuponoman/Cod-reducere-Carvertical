@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-carvertical",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere carVertical",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "carvertical",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-carvertical.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/carvertical"
+}
