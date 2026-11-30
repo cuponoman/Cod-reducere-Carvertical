@@ -33,4 +33,4 @@ Poti filtra sau remampa rezultatele cu orice functie nativa de array.
 
 Mentinut de comunitatea din jurul Cuponoman.ro, unde apar si noile oferte.
 
-Mai multe oferte gasesti la [https://cuponoman.ro/magazin/carvertical](https://cuponoman.ro/magazin/carvertical)...
+Cuvinte cheie: voucher, cupon, cod promotional, [cod reducere carVertical](https://cuponoman.ro/magazin/carvertical) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
